@@ -1,0 +1,9 @@
+.DS_Store
+.vscode
+__pycache__
+.venv
+berkeley-softfloat-3/
+berkeley-testfloat-3/
+*.bin
+softfloat_example/softfloat_example
+*.so
